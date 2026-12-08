@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>유승연 서비스 기획 포트폴리오</title>
+  <meta name="description" content="고치기 전에 이유부터 확인합니다. 내일배움캠프 PM/MD 과정에서 진행한 학습 프로젝트입니다.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" integrity="sha384-GIdEBaqGN9mNkDkMkzMHW8EKUqtpPIe/sLj1X7DIrnc9uPtLROJgmuDlh+3rBw0j" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <p class="brand">유승연</p>
+      <nav aria-label="섹션 이동">
+        <ul class="menu">
+          <li><a href="#project-01">프로젝트 01</a></li>
+          <li><a href="#project-02">프로젝트 02</a></li>
+          <li><a href="#links">작업물 링크</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="cover" aria-labelledby="top-title">
+      <div class="wrap">
+        <p class="kicker">서비스 기획 포트폴리오 · 유승연</p>
+        <h1 id="top-title">고치기 전에<br>이유부터 확인합니다</h1>
+
+        <ul class="shortcuts">
+          <li>
+            <a href="#project-01">
+              <span class="sc-text"><strong>01. 사이즈 추천 기능:</strong> 요구사항 정의부터 운영자 화면 검수까지 (개인 과제)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#project-02">
+              <span class="sc-text"><strong>02. 해칭룸 자사몰 역기획:</strong> 기획 의도를 살린 화면 개선 (6인 팀, PM)</span>
+            </a>
+          </li>
+        </ul>
+
+        <p class="note">내일배움캠프 PM/MD 과정에서 진행한 학습 프로젝트입니다.</p>
+      </div>
+    </section>
+
+    <!-- 프로젝트 01 -->
+    <section class="project" id="project-01" aria-labelledby="p1-title">
+      <div class="wrap">
+        <header class="project-head reveal">
+          <p class="kicker">프로젝트 01</p>
+          <h2 id="p1-title">01. 사이즈 추천 기능</h2>
+          <p class="project-sub">요구사항 정의부터 운영자 화면 검수까지 (개인 과제)</p>
+          <ol class="steps" aria-label="프로젝트 01 흐름">
+            <li><a href="#p1-problem">문제</a></li>
+            <li><a href="#p1-evidence">근거</a></li>
+            <li><a href="#p1-decision">결정</a></li>
+            <li><a href="#p1-result">결과</a></li>
+            <li><a href="#p1-learn">배운 점</a></li>
+          </ol>
+        </header>
+
+        <!-- 문제 -->
+        <section class="block reveal" id="p1-problem" aria-labelledby="p1-problem-h">
+          <p class="tag">문제</p>
+          <div class="body">
+            <p class="eyebrow">문제 정의와 우선순위</p>
+            <h3 id="p1-problem-h">사이즈 판단이 구매를 막는다는 가설</h3>
+          </div>
+        </section>
+
+        <!-- 근거 -->
+        <section class="block reveal" id="p1-evidence" aria-label="근거 숫자">
+          <p class="tag">근거</p>
+          <div class="body">
+            <div class="stats">
+              <div class="stat">
+                <p class="num">25.4%</p>
+                <p class="stat-label">데님의 사이즈 선택 후 장바구니 전환율</p>
+                <p class="stat-sub">(티셔츠 <span class="tn">54.7%</span>)</p>
+              </div>
+              <div class="stat">
+                <p class="num">14 / 21건</p>
+                <p class="stat-label">데님 VOC 중 사이즈 관련 문의</p>
+              </div>
+            </div>
+            <p class="note">실습 데이터 기준. AI로 PRD 초안을 작성한 뒤 원자료와 대조해 전환율의 분모 설명을 바로잡고, 데이터가 없는 지표는 삭제했습니다.</p>
+          </div>
+        </section>
+
+        <!-- 결정: 1안/2안 -->
+        <section class="block reveal" id="p1-decision" aria-label="1안과 2안 비교">
+          <p class="tag">결정</p>
+          <div class="body">
+            <table class="data compare">
+              <caption>1안과 2안 비교</caption>
+              <thead>
+                <tr>
+                  <th scope="col">비교</th>
+                  <th scope="col" class="pick">1안: 키·몸무게 사이즈 추천 (선정)</th>
+                  <th scope="col">2안: AI 가상 착용</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">구현 난이도</th>
+                  <td class="pick" data-label="1안: 키·몸무게 사이즈 추천 (선정)">중</td>
+                  <td data-label="2안: AI 가상 착용">상</td>
+                </tr>
+                <tr>
+                  <th scope="row">예상 기간</th>
+                  <td class="pick" data-label="1안: 키·몸무게 사이즈 추천 (선정)">약 8주</td>
+                  <td data-label="2안: AI 가상 착용">약 12주</td>
+                </tr>
+                <tr>
+                  <th scope="row">주요 리스크</th>
+                  <td class="pick" data-label="1안: 키·몸무게 사이즈 추천 (선정)">체형 반영의 한계</td>
+                  <td data-label="2안: AI 가상 착용">핏 재현, 비용, 사진 개인정보</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 결정: 고객 화면 -->
+        <section class="block reveal" id="p1-customer" aria-labelledby="p1-customer-h">
+          <p class="tag">결정</p>
+          <div class="body split">
+            <div class="text">
+              <p class="eyebrow">고객 화면</p>
+              <h3 id="p1-customer-h">실측 확인부터 장바구니까지 한 흐름</h3>
+
+              <h4>흐름</h4>
+              <ol class="flow-list">
+                <li>실측표 확인</li>
+                <li>키·몸무게 입력</li>
+                <li>추천 결과와 근거 확인</li>
+                <li>사이즈 선택 후 장바구니</li>
+              </ol>
+
+              <h4>설계 기준</h4>
+              <ul class="plain">
+                <li>추천과 다른 사이즈도 직접 선택</li>
+                <li>입력값은 저장·전송하지 않음</li>
+                <li>추천 실패 시에도 구매 흐름 유지</li>
+              </ul>
+
+              <p class="link-line"><a href="https://dbtmddus125.github.io/dailyfit-mall/a.html" target="_blank" rel="noopener">고객 화면 열기<span class="nw">&#32;(새 창)</span></a></p>
+            </div>
+
+            <figure class="shot shot-phone">
+              <a class="shot-link" href="img/customer.png" target="_blank" rel="noopener" aria-label="고객 화면 캡처 원본 크기로 보기 (새 창)"><img src="img/customer.png" width="390" height="844" loading="lazy" alt="고객 화면 캡처: 사이즈 추천 결과로 M 사이즈를 추천해요 문구와 이 사이즈 선택 버튼, 아래에 바지 상품 이미지"></a>
+              <figcaption>AI 코딩 도구로 구현.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- 결정: 운영자 화면 -->
+        <section class="block reveal" id="p1-admin" aria-labelledby="p1-admin-h">
+          <p class="tag">결정</p>
+          <div class="body">
+            <p class="eyebrow">운영자 화면</p>
+            <h3 id="p1-admin-h">승인된 정보만 고객에게 보이도록</h3>
+
+            <h4>상태 흐름</h4>
+            <ol class="diagram">
+              <li>MD 작성</li>
+              <li>검수 요청</li>
+              <li>관리자 승인 또는 반려</li>
+              <li>고객 화면 반영</li>
+            </ol>
+
+            <h4>예외와 규칙</h4>
+            <ul class="plain">
+              <li>승인 전에는 기존 승인값 유지</li>
+              <li>반려 사유 필수</li>
+              <li>빈값·0 이하 입력은 요청 차단</li>
+              <li>상품별 추천 노출 ON/OFF</li>
+              <li>시각·역할·상태 변경 이력</li>
+            </ul>
+
+            <p class="link-line"><a href="https://dbtmddus125.github.io/dailyfit-mall/admin.html" target="_blank" rel="noopener">운영자 화면 열기<span class="nw">&#32;(새 창)</span></a></p>
+
+            <figure class="shot shot-wide">
+              <a class="shot-link" href="img/admin.png" target="_blank" rel="noopener" aria-label="운영자 화면 캡처 원본 크기로 보기 (새 창)"><img src="img/admin.png" width="1280" height="800" loading="lazy" alt="운영자 화면 캡처: 사이즈 추천 관리, 와이드 데님 팬츠의 사이즈별 실측표 입력칸과 고객 사이즈 추천 노출 체크"></a>
+              <figcaption>로그인·서버 없이 같은 브라우저에서 연동되는 실습으로 구현했습니다.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- 결과 -->
+        <section class="block reveal" id="p1-result" aria-labelledby="p1-result-h">
+          <p class="tag">결과</p>
+          <div class="body">
+            <p class="eyebrow">검증과 판단</p>
+            <h3 id="p1-result-h">동작은 통과, 확대 배포는 보류</h3>
+
+            <div class="stats">
+              <div class="stat">
+                <p class="num">17 / 17</p>
+                <p class="stat-label">QA 항목 통과</p>
+                <p class="stat-sub">화면 배치, 승인·반려, 입력 오류, 추천 OFF, 장바구니 연결 확인</p>
+              </div>
+              <div class="stat">
+                <p class="num">+1.15%p</p>
+                <p class="stat-label">가상 A/B 실험</p>
+                <ul class="detail">
+                  <li>25.40% → 26.55%</li>
+                  <li>95% 신뢰구간 −0.42 ~ +2.72%p</li>
+                  <li>p = 0.151, 목표 35% 미달</li>
+                </ul>
+              </div>
+            </div>
+            <p class="note">실험 수치는 검증용 가상 데이터이며 실제 서비스 성과가 아닙니다.</p>
+          </div>
+        </section>
+
+        <!-- 배운 점 -->
+        <section class="block reveal" id="p1-learn" aria-label="한계와 배운 점">
+          <p class="tag">배운 점</p>
+          <div class="body">
+            <h3 class="h3-plain">남은 한계</h3>
+            <p>추천은 임시 BMI 규칙이라 상품 실측값을 계산에 반영하지 않습니다. 실측·착용 데이터 검증이 필요합니다.</p>
+            <h3 class="h3-plain">배운 점</h3>
+            <p>고객 화면뿐 아니라 관리하는 사람의 절차, 예외 상황, 검수 기준까지 설계해야 합니다.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- 프로젝트 02 -->
+    <section class="project alt" id="project-02" aria-labelledby="p2-title">
+      <div class="wrap">
+        <header class="project-head reveal">
+          <p class="kicker">프로젝트 02</p>
+          <h2 id="p2-title">02. 해칭룸 자사몰 역기획</h2>
+          <p class="project-sub">기획 의도를 살린 화면 개선 (6인 팀, PM)</p>
+          <ol class="steps" aria-label="프로젝트 02 흐름">
+            <li><a href="#p2-problem">문제</a></li>
+            <li><a href="#p2-evidence">근거</a></li>
+            <li><a href="#p2-decision">결정</a></li>
+            <li><a href="#p2-result">결과</a></li>
+            <li><a href="#p2-learn">배운 점</a></li>
+          </ol>
+        </header>
+
+        <!-- 문제 -->
+        <section class="block reveal" id="p2-problem" aria-labelledby="p2-problem-h">
+          <p class="tag">문제</p>
+          <div class="body">
+            <p class="eyebrow">문제와 가설</p>
+            <h3 id="p2-problem-h">불편 뒤에 있는 의도를 먼저 읽기</h3>
+          </div>
+        </section>
+
+        <!-- 근거 -->
+        <section class="block reveal" id="p2-evidence" aria-label="관찰과 가설">
+          <p class="tag">근거</p>
+          <div class="body">
+            <h4>관찰</h4>
+            <ul class="plain">
+              <li>자사몰에 리뷰 영역이 없음</li>
+              <li>상세페이지에 멤버십과 회원 전용 적립 안내</li>
+              <li>초록색이 아닌 N pay 버튼</li>
+            </ul>
+            <h4>가설</h4>
+            <p>브랜드는 회원가입을 유도하고 있다. 쿠폰을 회원가입과 연결하면 비회원의 회원 전환을 높일 수 있다.</p>
+            <p class="note">학습용 역기획이며 해칭룸의 공식 작업이 아닙니다. 가설은 브랜드에 확인하거나 실험으로 검증하지 않았습니다.</p>
+          </div>
+        </section>
+
+        <!-- 결정 -->
+        <section class="block reveal" id="p2-decision" aria-label="개선 방향, 내 역할, 화면별 수정">
+          <p class="tag">결정</p>
+          <div class="body">
+            <h4>개선 방향</h4>
+            <ul class="plain">
+              <li>회원가입으로 이어지는 <span class="tn">10%</span> 쿠폰과 회원 전용 안내</li>
+              <li>비회원 구매 수단은 유지</li>
+              <li>회원 구매가 먼저 보이도록 버튼 구성</li>
+            </ul>
+
+            <h4>내 역할 (6인 팀의 PM)</h4>
+            <p>상세페이지 문제 정의와 개선 방향 설정, 홈·기획전·상세페이지 시안 수정, 쿠폰-N pay 구조 설계, KPI 보완 방향 정리</p>
+
+            <p class="eyebrow table-eyebrow">Figma Make 시안</p>
+            <h3 class="h3-table">탐색에서 구매 판단까지 화면 개선</h3>
+            <table class="data edits">
+              <caption>화면별 수정 내용</caption>
+              <thead>
+                <tr>
+                  <th scope="col">화면</th>
+                  <th scope="col">내가 수정한 내용</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">홈</th>
+                  <td data-label="내가 수정한 내용">상품 구성과 순서 정리, 착용컷·디테일 호버 이미지, 상품을 가리던 로고 박스 제거</td>
+                </tr>
+                <tr>
+                  <th scope="row">상세페이지</th>
+                  <td data-label="내가 수정한 내용">사이즈 가이드·리뷰·관련상품 이동 메뉴, 구매 정보 정리</td>
+                </tr>
+                <tr>
+                  <th scope="row">리뷰·관련상품</th>
+                  <td data-label="내가 수정한 내용">체형·사이즈를 보여주는 샘플 리뷰(샘플 표시), 코디에 맞는 상품 연결</td>
+                </tr>
+                <tr>
+                  <th scope="row">기획전</th>
+                  <td data-label="내가 수정한 내용">상품 상세페이지 링크 연결</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 결과 -->
+        <section class="block reveal" id="p2-result" aria-label="팀이 받은 피드백">
+          <p class="tag">결과</p>
+          <div class="body">
+            <h3 class="h3-plain">팀이 받은 피드백</h3>
+            <p>착장 제안과 리뷰·사이즈 정보가 구매 판단을 돕는다는 평가</p>
+          </div>
+        </section>
+
+        <!-- 배운 점 -->
+        <section class="block reveal" id="p2-learn" aria-label="보완할 점과 배움">
+          <p class="tag">배운 점</p>
+          <div class="body">
+            <h3 class="h3-plain">보완할 점과 배움</h3>
+            <p>KPI 기준값이 없었습니다. 다음에는 회원가입률, 기획전 방문·클릭률처럼 목적에 맞는 지표의 우선순위와 근거를 먼저 정하겠습니다.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- 작업물 링크 -->
+    <section class="project links" id="links" aria-labelledby="links-title">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="kicker">작업물 링크</p>
+          <h2 id="links-title">직접 확인할 수 있는 화면</h2>
+        </div>
+
+        <ul class="link-rows reveal">
+          <li>
+            <p class="row-title">01 사이즈 추천 · 고객 개선 화면</p>
+            <p><a class="url" href="https://dbtmddus125.github.io/dailyfit-mall/a.html" target="_blank" rel="noopener">dbtmddus125.github.io/dailyfit-mall/a.html<span class="nw">&#32;(새 창)</span></a></p>
+            <p class="row-desc">'와이드 데님 팬츠'를 선택하면 추천 기능을 볼 수 있습니다.</p>
+          </li>
+          <li>
+            <p class="row-title">01 사이즈 추천 · 운영자 화면</p>
+            <p><a class="url" href="https://dbtmddus125.github.io/dailyfit-mall/admin.html" target="_blank" rel="noopener">dbtmddus125.github.io/dailyfit-mall/admin.html<span class="nw">&#32;(새 창)</span></a></p>
+            <p class="row-desc">실습 역할을 바꿔 검수 요청과 승인을 확인할 수 있습니다.</p>
+          </li>
+          <li>
+            <p class="row-title">02 해칭룸 역기획 · Figma Make 시안 (팀 프로젝트)</p>
+            <p class="plain-text">Figma Make 시안 열기</p>
+            <p class="row-desc">학습용 시안이며 해칭룸의 공식 페이지가 아닙니다.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><a href="#top">맨 위로</a></p>
+    </div>
+  </footer>
+</body>
+</html>
